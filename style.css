@@ -617,3 +617,72 @@ nav a.active {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* ── Contribution graph ─────────────────────────────────── */
+:root {
+  --g0: light-dark(#ebedf0, #2a2a28);
+  --g1: light-dark(#9be9a8, #0e4429);
+  --g2: light-dark(#40c463, #006d32);
+  --g3: light-dark(#30a14e, #26a641);
+  --g4: light-dark(#216e39, #39d353);
+}
+.graph-card { padding: 16px 18px 14px; }
+.graph-scroll { overflow-x: auto; scrollbar-width: thin; padding-bottom: 2px; }
+.graph-months, .graph {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(8px, 1fr));
+  gap: 3px;
+  min-width: calc(var(--cols) * 11px);
+}
+.graph-months {
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 4px;
+  height: 16px;
+}
+.graph-months span { white-space: nowrap; }
+.graph { grid-template-rows: repeat(7, auto); }
+.graph i, .graph-legend i {
+  display: block;
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: var(--g0);
+}
+.graph i[data-l="1"], .graph-legend i[data-l="1"] { background: var(--g1); }
+.graph i[data-l="2"], .graph-legend i[data-l="2"] { background: var(--g2); }
+.graph i[data-l="3"], .graph-legend i[data-l="3"] { background: var(--g3); }
+.graph i[data-l="4"], .graph-legend i[data-l="4"] { background: var(--g4); }
+.graph i:hover { outline: 1.5px solid var(--ink); outline-offset: 0; }
+.graph-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.graph-foot b { color: var(--ink); font-weight: 500; }
+.graph-legend { display: inline-flex; align-items: center; gap: 3px; }
+.graph-legend i { width: 10px; }
+@media (prefers-reduced-motion: no-preference) {
+  .view.active .graph i { animation: pop 0.4s ease both; animation-delay: calc(var(--c) * 10ms + 0.15s); }
+}
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.4); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ── Small bits of life ─────────────────────────────────── */
+.card, .post-item { transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease; }
+.card:hover, .post-item:hover { transform: translateY(-2px); border-color: light-dark(rgba(0,0,0,0.12), #4d4d47); }
+.graph-card:hover { transform: none; }
+.card-icon img, .post-icon img { transition: transform 0.35s ease; }
+.card:hover .card-icon img, .post-item:hover .post-icon img { transform: scale(1.12); }
+.avatar { transition: transform 0.4s ease; }
+.avatar:hover { transform: rotate(-6deg) scale(1.06); }
+.card-icon { background: #fff; }
+@media (prefers-reduced-motion: reduce) {
+  .card:hover, .post-item:hover { transform: none; }
+}

@@ -17,6 +17,33 @@ function showView(view, scroll) {
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
+  countUp();
+}
+
+/* ── Stat numbers count up once per view ────────────────── */
+function countUp() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('.view.active .stat b:not([data-done])').forEach(el => {
+    const text = el.textContent;
+    const m = text.match(/^([^\d]*)([\d,.]+)(.*)$/);
+    if (!m) return;
+    el.dataset.done = '1';
+    const target = parseFloat(m[2].replace(/,/g, ''));
+    const decimals = (m[2].split('.')[1] || '').length;
+    const comma = m[2].includes(',');
+    const start = performance.now(), dur = 900;
+    const fmt = v => {
+      let s = v.toFixed(decimals);
+      if (comma) s = Number(s).toLocaleString('en-IN');
+      return m[1] + s + m[3];
+    };
+    const tick = now => {
+      const t = Math.min(1, (now - start) / dur);
+      el.textContent = fmt(target * (1 - Math.pow(1 - t, 3)));
+      if (t < 1) requestAnimationFrame(tick); else el.textContent = text;
+    };
+    requestAnimationFrame(tick);
+  });
 }
 
 window.addEventListener('hashchange', () => showView(currentView(), true));
