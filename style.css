@@ -630,9 +630,9 @@ nav a.active {
 .graph-scroll { overflow-x: auto; scrollbar-width: thin; padding-bottom: 2px; }
 .graph-months, .graph {
   display: grid;
-  grid-template-columns: repeat(var(--cols), minmax(8px, 1fr));
-  gap: 3px;
-  min-width: calc(var(--cols) * 11px);
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: 2px;
+  min-width: calc(var(--cols) * 8px);
 }
 .graph-months {
   font-size: 11px;
