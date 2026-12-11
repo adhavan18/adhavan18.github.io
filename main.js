@@ -17,28 +17,9 @@ function showView(view, scroll) {
     if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
-  setTimeout(triggerFades, 50);
 }
 
 window.addEventListener('hashchange', () => showView(currentView(), true));
-
-/* ── Fade-in on scroll ──────────────────────────────────── */
-const io = 'IntersectionObserver' in window
-  ? new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08 })
-  : null;
-
-function triggerFades() {
-  document.querySelectorAll('.view.active .fade:not(.in)').forEach(el => {
-    if (io) io.observe(el); else el.classList.add('in');
-  });
-}
 
 showView(currentView(), false);
 
