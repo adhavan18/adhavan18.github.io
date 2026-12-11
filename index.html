@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tamil Adhavan · ML Engineer</title>
+<meta name="description" content="Tamil Adhavan: computer vision engineer, co-founder of BillianceAI and open-source contributor with 57 merged PRs at Roboflow, NVIDIA, Microsoft and SQLFluff.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Tamil Adhavan · ML Engineer">
+<meta property="og:description" content="Tamil Adhavan: computer vision engineer, co-founder of BillianceAI and open-source contributor with 57 merged PRs at Roboflow, NVIDIA, Microsoft and SQLFluff.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adhavan18.github.io/">
+<meta property="og:image" content="https://adhavan18.github.io/img/me.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="img/me.jpg">
+<link rel="canonical" href="https://adhavan18.github.io/">
+<script>
+try {
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'dark' || savedTheme === 'light') document.documentElement.dataset.theme = savedTheme;
+} catch {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="col">
+
+<nav aria-label="Sections">
+<a href="#" data-view="home" class="active">Home</a>
+<a href="#projects" data-view="projects">Projects</a>
+<a href="#open-source" data-view="open-source">Open Source</a>
+<a href="#wins" data-view="wins">Wins</a>
+<button type="button" class="theme-toggle" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+<svg class="switch-track" width="54" height="28" viewBox="0 0 54 28" fill="currentColor" aria-hidden="true">
+<path d="M16 7a7.4 7.4 0 1 0 5 10.5A6.6 6.6 0 0 1 16 7Z"/>
+<circle cx="40" cy="14" r="3.3"/>
+<path d="M40 6v2m0 12v2m-8-8h2m12 0h2M34.4 8.4l1.4 1.4m8.4 8.4 1.4 1.4m0-11.2-1.4 1.4m-8.4 8.4-1.4 1.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+<circle class="switch-thumb" cx="14" cy="14" r="10"/>
+</svg>
+</button>
+</nav>
+
+<main>
+<div id="view-home" class="view active">
+<div class="hero">
+<div class="hero-identity">
+<img class="avatar" src="img/me.jpg" alt="Tamil Adhavan" width="54" height="54">
+<h1 class="hero-name">tamil adhavan</h1>
+</div>
+<p class="hero-tagline">ml engineer · computer vision · open source</p>
+<p class="hero-bio">
+I'm Tamil, a final-year CS student at SRM. I co-founded BillianceAI, where I build real-time computer vision
+for retail stores, and I contribute to open source: 57 merged PRs across 14 repos including Roboflow,
+NVIDIA, Microsoft and SQLFluff. Explore my work below :)
+</p>
+</div>
+<section class="section fade">
+<h2 class="section-title">what i do</h2>
+<div class="card">
+<div class="card-header">
+<div class="card-icon purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+<div class="card-meta">
+<div class="card-title">Co-founder &amp; ML Engineer • <a href="https://billianceai.lovable.app/" target="_blank" rel="noopener">BillianceAI</a></div>
+<div class="card-date">2024 – Present</div>
+</div>
+</div>
+<ul>
+<li>Own the full ML lifecycle in production, from data collection and training to deployment and monitoring, for <b>paying retail clients</b> in Chennai and Bangalore.</li>
+<li>Built real-time detection services sustaining <b>96.5% accuracy at 28 FPS</b>; temporal smoothing across tracked identities cut false positives by <b>30%</b>.</li>
+<li>Built the <b>FastAPI</b> backend, data pipelines and containerised cloud deployment, and work directly with clients from requirements to live issue resolution.</li>
+</ul>
+</div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/nokia.png" alt="Nokia" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title">Software Engineering Intern, CV &amp; ML • <a href="https://www.nokia.com/" target="_blank" rel="noopener">Nokia</a></div>
+<div class="card-date">Dec 2024 – Jan 2025</div>
+</div>
+</div>
+<ul>
+<li>Fine-tuned and deployed a <b>vision-language model</b> for PCB defect inspection onto a live assembly line at <b>~77% detection accuracy</b> on real shopfloor imagery.</li>
+<li>Handled augmentation, threshold tuning and inference failure analysis, and built a <b>C++ simulation</b> as a validation harness before production rollout.</li>
+</ul>
+</div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon amber"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M6.5 17A2.5 2.5 0 0 0 4 19.5 2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+<div class="card-meta">
+<div class="card-title">Software Engineer Intern • <a href="https://www.cict.in/" target="_blank" rel="noopener">Central Institute of Classical Tamil</a></div>
+<div class="card-date">May 2024 – Jul 2024</div>
+</div>
+</div>
+<ul>
+<li>Built a <b>Python OCR</b> and data-processing pipeline that turns degraded, unlabelled Tamil manuscript scans into structured, queryable records.</li>
+<li>Shipped <b>2 Android apps</b> end to end to the Google Play Store, and later the <a href="https://cictdigitalarchives.vercel.app" target="_blank" rel="noopener">CICT Digital Archives</a> with <b>12 live research tools</b>.</li>
+</ul>
+</div>
+</section>
+<section class="section fade">
+<div class="section-head"><h2 class="section-title">tech stack</h2><span>numbers from GitHub, Dec 2026</span></div>
+<div class="stats">
+<div class="stat"><b>2,381</b><span>contributions in the last year</span></div>
+<div class="stat"><b>57</b><span>pull requests merged upstream</span></div>
+<div class="stat"><b>14</b><span>open-source repos contributed to</span></div>
+<div class="stat"><b>69</b><span>repos of my own built</span></div>
+</div>
+<div class="card">
+<div class="stack-group">
+<div class="stack-label">languages · my repos and merged upstream PRs</div>
+<div class="stack-row"><span class="name">Python</span><span class="meter" aria-hidden="true"><i style="--v:100"></i></span><span class="nums"><b>17</b> repos · <b>48</b> merged PRs</span></div>
+<div class="stack-row"><span class="name">TypeScript</span><span class="meter" aria-hidden="true"><i style="--v:45"></i></span><span class="nums"><b>8</b> repos · <b>5</b> merged PRs</span></div>
+<div class="stack-row"><span class="name">JavaScript</span><span class="meter" aria-hidden="true"><i style="--v:41"></i></span><span class="nums"><b>11</b> repos</span></div>
+<div class="stack-row"><span class="name">Java</span><span class="meter" aria-hidden="true"><i style="--v:25"></i></span><span class="nums"><b>4</b> repos</span></div>
+<div class="stack-row"><span class="name">Go</span><span class="meter" aria-hidden="true"><i style="--v:21"></i></span><span class="nums"><b>3</b> merged PRs</span></div>
+<div class="stack-row"><span class="name">C++</span><span class="meter" aria-hidden="true"><i style="--v:12"></i></span><span class="nums"><b>1</b> repo</span></div>
+<div class="stack-row"><span class="name">HTML / CSS</span><span class="meter" aria-hidden="true"><i style="--v:30"></i></span><span class="nums"><b>6</b> repos</span></div>
+<div class="stack-row"><span class="name">Rust</span><span class="meter" aria-hidden="true"><i style="--v:12"></i></span><span class="nums"><b>1</b> merged PR</span></div>
+<div class="stack-row"><span class="name">Swift</span><span class="meter" aria-hidden="true"><i style="--v:12"></i></span><span class="nums"><b>1</b> repo</span></div>
+</div>
+<div class="stack-group">
+<div class="stack-label">ai / ml</div>
+<div class="tags">
+<span class="tag">PyTorch</span><span class="tag">YOLOv8<span class="n">28 FPS</span></span><span class="tag">ByteTrack</span><span class="tag">OpenCV</span><span class="tag">Kornia<span class="n">6 PRs</span></span><span class="tag">Albumentations<span class="n">3 PRs</span></span><span class="tag">Supervision<span class="n">4 PRs</span></span><span class="tag">Vision-language models</span><span class="tag">OCR</span><span class="tag">LLMs &amp; RAG</span><span class="tag">FAISS</span><span class="tag">TensorFlow</span><span class="tag">scikit-learn</span><span class="tag">CUDA</span>
+</div>
+</div>
+<div class="stack-group">
+<div class="stack-label">backend, data &amp; infra</div>
+<div class="tags">
+<span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">SQL<span class="n">10 dialects</span></span><span class="tag">Snowflake</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">CI/CD</span><span class="tag">Linux</span><span class="tag">Git<span class="n">1,886 commits</span></span>
+</div>
+</div>
+<div class="stack-group">
+<div class="stack-label">frontend &amp; apps</div>
+<div class="tags">
+<span class="tag">React 19</span><span class="tag">TanStack Start</span><span class="tag">Tailwind CSS</span><span class="tag">Vercel<span class="n">11 deploys</span></span><span class="tag">Android<span class="n">2 Play Store apps</span></span>
+</div>
+</div>
+<div class="stack-group">
+<div class="stack-label">problem solving</div>
+<div class="tags">
+<span class="tag">LeetCode<span class="n">350+ solved</span></span><span class="tag">100 Days Badge<span class="n">2026</span></span><span class="tag">Python · C++ · Java</span>
+</div>
+</div>
+</div>
+</section>
+<section class="section fade">
+<div class="section-head"><h2 class="section-title">open source</h2><a href="#open-source">all 57 PRs →</a></div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/roboflow.png" alt="Roboflow" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title">Contributor • <a href="https://github.com/roboflow" target="_blank" rel="noopener">Roboflow</a> <span class="muted">· 16 merged</span></div>
+<div class="card-date">Jun 2026 – Dec 2026</div>
+</div>
+</div>
+<ul>
+<li>Added <b>7 augmentations</b> to rf-detr's Kornia GPU backend (ToGray, Blur, Sharpen, Equalize, CLAHE, Perspective, ShiftScaleRotate) and aligned its defaults with Albumentations.</li>
+<li>Fixed keypoints drifting out of alignment with the image in rf-detr's Albumentations pipeline, and added opt-in antialiased resizing at predict time.</li>
+<li>Merged into <b>supervision (52k ★)</b>: COCO segmentation round-trips and oriented-box smoothing, credited in <b>v0.29.0</b>; made inference's MemoryCache lock actually serialise per key.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">PyTorch</span>
+<span class="tag">Kornia</span>
+<span class="tag">Computer Vision</span>
+<span class="tag">Object Detection</span>
+</div>
+</div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/sqlfluff.png" alt="SQLFluff" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title">Contributor • <a href="https://github.com/sqlfluff/sqlfluff" target="_blank" rel="noopener">SQLFluff</a> <span class="muted">· 20 merged</span></div>
+<div class="card-date">Jul 2026 – Nov 2026</div>
+</div>
+</div>
+<ul>
+<li>Extended the parser across <b>10 SQL dialects</b>: Trino, Snowflake, Oracle, ClickHouse, BigQuery, T-SQL, Redshift, Teradata, DuckDB and MySQL.</li>
+<li>Added grammar for MATCH_RECOGNIZE, flashback and time-travel queries, materialized views, ATTACH/DETACH and full-text MATCH ... AGAINST.</li>
+<li>Added the <b>minimum_empty_lines_between_statements</b> option to rule LT15 and fixed CV11 rewriting MySQL's reversed CONVERT arguments.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">SQL</span>
+<span class="tag">Parsers</span>
+<span class="tag">Linting</span>
+</div>
+</div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/nvidia.png" alt="NVIDIA" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title">Contributor • <a href="https://github.com/NVIDIA/earth2studio" target="_blank" rel="noopener">NVIDIA Earth2Studio</a> <span class="muted">· 7 merged</span></div>
+<div class="card-date">Dec 2026</div>
+</div>
+</div>
+<ul>
+<li>Fixed energy score precision for ensembles of <b>more than 25 members</b> and drew independent correlated spherical noise for each member.</li>
+<li>Fixed data source bugs: NaN for missing GRIB points, IBTrACS rows filtered to the requested times, ISD station ids keeping leading zeros, and total cloud cover from all layers.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">PyTorch</span>
+<span class="tag">Weather & Climate AI</span>
+<span class="tag">Data Pipelines</span>
+</div>
+</div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/microsoft.png" alt="Microsoft" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title">Contributor • <a href="https://github.com/microsoft/kiota" target="_blank" rel="noopener">Microsoft Kiota</a> &amp; <a href="https://github.com/microsoft/debugpy" target="_blank" rel="noopener">debugpy</a> <span class="muted">· 9 merged</span></div>
+<div class="card-date">Dec 2026</div>
+</div>
+</div>
+<ul>
+<li>Fixed SDK bugs across <b>4 Kiota repos in 3 languages</b>: header joining, DateOnly/TimeOnly/Duration in sendPrimitive, form serialisation of unset objects, base url handling and reused path parameters.</li>
+<li>Made <b>debugpy</b> decode source request files with their declared source encoding.</li>
+</ul>
+<div class="tags">
+<span class="tag">TypeScript</span>
+<span class="tag">Go</span>
+<span class="tag">Python</span>
+<span class="tag">SDKs</span>
+<span class="tag">HTTP</span>
+</div>
+</div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon slate"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
+<div class="card-meta">
+<div class="card-title">Also merged in</div>
+<div class="card-date">Jun 2026 – Dec 2026</div>
+</div>
+</div>
+<ul>
+<li><a href="https://github.com/copperheadhq/copperhead" target="_blank" rel="noopener">copperhead</a> (763 ★): Windows-safe config paths and markdown tables without outer pipes, <b>2 PRs</b>.</li>
+<li><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy</a> (2.3k ★): name the real cause when a chosen audio track can't be read.</li>
+<li><a href="https://github.com/snowflakedb/snowflake-connector-python" target="_blank" rel="noopener">snowflake-connector-python</a>: fixed async key-pair auth missing its passphrase parameter.</li>
+<li><a href="https://github.com/utksh1/SecuScan" target="_blank" rel="noopener">SecuScan</a>: synced the repository map with the real structure.</li>
+</ul>
+<div class="tags">
+<span class="tag">TypeScript</span>
+<span class="tag">Rust</span>
+<span class="tag">Python</span>
+</div>
+</div>
+</section>
+<section class="section fade">
+<h2 class="section-title">education</h2>
+<div class="card">
+<div class="card-header">
+<div class="card-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+<div class="card-meta">
+<div class="card-title">B.Tech, Computing Technologies (CSE) · SRM Institute of Science and Technology</div>
+<div class="card-date">2023 – 2027</div>
+</div>
+</div>
+<ul>
+<li><b>CGPA:</b> 8.26/10</li>
+<li><b>Coursework:</b> Data Structures &amp; Algorithms, Machine Learning, DBMS, Operating Systems, Computer Networks, High Performance Computing (CUDA, OpenMP, MPI).</li>
+<li><b>Community:</b> Technical Head at IEEE-TEMS SRM, which I helped found; organiser and judge for GitHub Ossome Hacks 2.0.</li>
+</ul>
+</div>
+</section>
+<section class="section fade">
+<div class="section-head"><h2 class="section-title">achievements</h2><a href="#wins">all 20 wins →</a></div>
+<div class="card">
+<div class="card-header">
+<div class="card-icon orange"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></div>
+<div class="card-meta">
+<div class="card-title">Highlights &amp; Awards</div>
+</div>
+</div>
+<ul>
+<li><b>Hackathons:</b> <b>20 wins</b> and <b>8 first places</b> between Sep 2024 and Nov 2025, with <b>₹1,10,000</b> in prize money across 10 cheques.</li>
+<li><b>Innovators’ Day 2025:</b> 1st out of <b>700+ teams</b> from 50+ colleges across India.</li>
+<li><b>Technova · Qubitron 2k25:</b> 1st at CIT Coimbatore, with an NVIDIA principal architect on the jury.</li>
+<li><b>GPU Poster Fest 2.0:</b> 1st for GPU-Core Tune, a framework targeting the 20–40% of GPU cores left idle by warp scheduling.</li>
+<li><b>HackNDroid, VIT Chennai:</b> 3rd of <b>122 teams</b> over 24 hours.</li>
+<li><b>Writing:</b> a LinkedIn post on what AI means for a Chennai auto driver reached <b>95,384 impressions</b>.</li>
+<li><b>Volunteering:</b> 100+ hours with Thozhamai NGO in the resettlement colonies of Semmencheri and Perumbakkam.</li>
+</ul>
+</div>
+</section>
+<section class="section fade">
+<h2 class="section-title">what excites me</h2>
+<p class="prose">Computer vision that has to run on real hardware with real data: shop floor cameras, old manuscript scans,
+tight latency budgets. Right now I'm spending most of my time on ML infrastructure in open source, mainly augmentation
+pipelines, inference servers and SDKs.</p>
+</section>
+<section class="section fade">
+<h2 class="section-title">let's connect</h2>
+<p class="connect-text">
+Want to talk computer vision, open source or hackathons? Reach out.
+</p>
+<div class="connect-links">
+<a href="mailto:sk.tamiladhavan@gmail.com">sk.tamiladhavan@gmail.com</a>
+<a href="https://www.linkedin.com/in/tamiladhavan/" target="_blank" rel="noopener">linkedin</a>
+<a href="https://github.com/adhavan18" target="_blank" rel="noopener">github</a>
+<a href="https://leetcode.com/u/adhavan_23/" target="_blank" rel="noopener">leetcode</a>
+</div>
+</section>
+</div>
+
+<div id="view-projects" class="view">
+<div class="posts-header">
+<h2 class="section-title">projects</h2>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://billianceai.lovable.app/" target="_blank" rel="noopener">BillianceAI</a></div>
+<div class="card-date">Retail shoplifting detection with instant alerts</div>
+</div>
+</div>
+<ul>
+<li>Real-time system that flags suspicious activity across a store and alerts staff instantly; <b>in production with paying clients</b>.</li>
+<li>Detection and tracking at <b>96.5% accuracy, 28 FPS</b>, with temporal smoothing across identities cutting false positives <b>30%</b>.</li>
+<li>Won <b>1st of 700+ teams</b> at Innovators' Day 2025 and most of my other hackathons.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">PyTorch</span>
+<span class="tag">YOLOv8</span>
+<span class="tag">ByteTrack</span>
+<span class="tag">FastAPI</span>
+<span class="tag">Docker</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon amber"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M6.5 17A2.5 2.5 0 0 0 4 19.5 2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://cictdigitalarchives.vercel.app" target="_blank" rel="noopener">CICT Digital Archives</a></div>
+<div class="card-date">Open-access Classical Tamil research tools</div>
+</div>
+</div>
+<ul>
+<li><b>12 live tools</b> for the Central Institute of Classical Tamil: a Sangam corpus concordance, a digital lexicon, Tirukkural concordance and grammar works.</li>
+<li>Includes a <b>Tamil audio lexicon</b> built from the 1924–1939 Madras Tamil Lexicon, plus an archive of <b>41 classical texts</b>.</li>
+</ul>
+<div class="tags">
+<span class="tag">TypeScript</span>
+<span class="tag">React 19</span>
+<span class="tag">TanStack Start</span>
+<span class="tag">Tailwind CSS</span>
+<span class="tag">Vercel</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon teal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/adhavan18/quizcraft-x" target="_blank" rel="noopener">QuizCraft X</a></div>
+<div class="card-date">Turns a textbook PDF into a quiz</div>
+</div>
+</div>
+<ul>
+<li>Semantic chunking at embedding-similarity breakpoints instead of fixed windows.</li>
+<li><b>Hybrid retrieval</b> (BM25 + FAISS fused with Reciprocal Rank Fusion), <b>HyDE</b> query expansion and <b>cross-encoder reranking</b>.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">RAG</span>
+<span class="tag">FAISS</span>
+<span class="tag">BM25</span>
+<span class="tag">LLMs</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/nokia.png" alt="Nokia" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title">Visual Inspection System</div>
+<div class="card-date">PCB defect detection on Nokia's production line</div>
+</div>
+</div>
+<ul>
+<li>Vision-language model fine-tuned for PCB defects and deployed to a live shopfloor at <b>~77% detection accuracy</b>.</li>
+<li>A <b>C++ simulation</b> harness to validate changes before they reach production.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">PyTorch</span>
+<span class="tag">VLMs</span>
+<span class="tag">OpenCV</span>
+<span class="tag">C++</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></svg></div>
+<div class="card-meta">
+<div class="card-title">GPU-Core Tune</div>
+<div class="card-date">1st place, GPU Poster Fest 2.0</div>
+</div>
+</div>
+<ul>
+<li>Microarchitectural framework for NVIDIA GPUs targeting warp scheduling that leaves <b>20–40% of cores idle</b>.</li>
+<li>Tackles uncoalesced memory access that drags bandwidth below half of the <b>900+ GB/s</b> peak.</li>
+</ul>
+<div class="tags">
+<span class="tag">CUDA</span>
+<span class="tag">GPU Architecture</span>
+<span class="tag">HPC</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon indigo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/adhavan18/tredence" target="_blank" rel="noopener">Self-Pruning Neural Network</a></div>
+<div class="card-date">Prunes its own weights during training</div>
+</div>
+</div>
+<ul>
+<li>Every weight gets a learnable gate; <b>L1 regularisation</b> on the sigmoid gates drives weak connections to zero with no post-training pruning step.</li>
+<li>Trained and evaluated on <b>CIFAR-10</b>.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">PyTorch</span>
+<span class="tag">Model Compression</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon pink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://cict-ocr.vercel.app" target="_blank" rel="noopener">CICT OCR</a></div>
+<div class="card-date">ஒளி எழுத்துணரி, Tamil OCR</div>
+</div>
+</div>
+<ul>
+<li>Optical character recognition for Tamil text, released under the <b>MIT licence</b>.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">OCR</span>
+<span class="tag">Tamil NLP</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+<div class="card-meta">
+<div class="card-title">Tamil Document Intelligence</div>
+<div class="card-date">Solo build, Sarvam Epoch Buildathon</div>
+</div>
+</div>
+<ul>
+<li>Generative AI over Tamil heritage documents: manuscripts, <b>palm-leaf</b> and accession records.</li>
+<li>Extracts structure from degraded, unlabelled historical sources.</li>
+</ul>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">LLMs</span>
+<span class="tag">VLMs</span>
+<span class="tag">OCR</span>
+</div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://ieeetems.vercel.app" target="_blank" rel="noopener">IEEE TEMS SRM Portal</a></div>
+<div class="card-date">Website for the student chapter I helped start</div>
+</div>
+</div>
+<ul>
+<li>Events, projects and team directory, plus an <b>AI companion</b> powered by Gemini that answers questions about the chapter.</li>
+</ul>
+<div class="tags">
+<span class="tag">TypeScript</span>
+<span class="tag">React</span>
+<span class="tag">Framer Motion</span>
+<span class="tag">Gemini</span>
+</div>
+</div>
+</div>
+
+<div id="view-open-source" class="view">
+<div class="posts-header">
+<h2 class="section-title">open source</h2>
+<p class="prose">Every PR I've had merged into other people's projects, as of Dec 2026.</p>
+</div>
+<div class="stats fade">
+<div class="stat"><b>57</b><span>merged pull requests</span></div>
+<div class="stat"><b>14</b><span>repositories</span></div>
+<div class="stat"><b>82.6k</b><span>combined GitHub stars</span></div>
+<div class="stat"><b>4</b><span>languages: Python, TypeScript, Go, Rust</span></div>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/sqlfluff.png" alt="sqlfluff" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/sqlfluff/sqlfluff" target="_blank" rel="noopener">sqlfluff/sqlfluff</a> <span class="muted">· 20 merged</span></div>
+<div class="card-date">The modular SQL linter and auto-formatter · ★ 10.1k · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8943" target="_blank" rel="noopener">#8943</a><span class="pr-t">DuckDB: parse the ATTACH and DETACH statements</span><span class="pr-d">Nov 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8941" target="_blank" rel="noopener">#8941</a><span class="pr-t">ClickHouse: parse the INSERT ... FORMAT clause</span><span class="pr-d">Nov 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8991" target="_blank" rel="noopener">#8991</a><span class="pr-t">MySQL: parse full-text MATCH ... AGAINST search</span><span class="pr-d">Nov 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8990" target="_blank" rel="noopener">#8990</a><span class="pr-t">Trino: parse FOR TIMESTAMP / VERSION AS OF time travel</span><span class="pr-d">Nov 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8940" target="_blank" rel="noopener">#8940</a><span class="pr-t">Trino: parse CREATE/DROP MATERIALIZED VIEW</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8699" target="_blank" rel="noopener">#8699</a><span class="pr-t">Oracle: parse flashback query AS OF TIMESTAMP/SCN</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8696" target="_blank" rel="noopener">#8696</a><span class="pr-t">ClickHouse: parse the query-level SAMPLE clause</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8701" target="_blank" rel="noopener">#8701</a><span class="pr-t">Trino: parse MATCH_RECOGNIZE row pattern matching</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8700" target="_blank" rel="noopener">#8700</a><span class="pr-t">T-SQL: allow bare SYSTEM_VERSIONING = ON with no history-table options</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8541" target="_blank" rel="noopener">#8541</a><span class="pr-t">Oracle: support DELETE WHERE and INSERT ... WHERE in MERGE</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8526" target="_blank" rel="noopener">#8526</a><span class="pr-t">Redshift: parse array accessors in SUPER paths in the FROM clause</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8540" target="_blank" rel="noopener">#8540</a><span class="pr-t">Trino: support SHOW, DESCRIBE and EXPLAIN ANALYZE statements</span><span class="pr-d">Sep 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8282" target="_blank" rel="noopener">#8282</a><span class="pr-t">LT15: add minimum_empty_lines_between_statements</span><span class="pr-d">Sep 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8283" target="_blank" rel="noopener">#8283</a><span class="pr-t">CV11: leave CONVERT alone on mysql, where the arguments are reversed</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8276" target="_blank" rel="noopener">#8276</a><span class="pr-t">test(ST06): pin reordering of a qualified reference with a parameterised cast</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8241" target="_blank" rel="noopener">#8241</a><span class="pr-t">Snowflake: parse ADAPTIVE refresh mode, INITIALIZATION_WAREHOUSE, and streams on dynamic tables</span><span class="pr-d">Jul 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8240" target="_blank" rel="noopener">#8240</a><span class="pr-t">test(ST11): pin the UNNEST + deeply nested struct case from #6997</span><span class="pr-d">Jul 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8194" target="_blank" rel="noopener">#8194</a><span class="pr-t">BigQuery: parse EXCEPT/REPLACE after a wildcard on an array element</span><span class="pr-d">Jul 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8124" target="_blank" rel="noopener">#8124</a><span class="pr-t">Teradata: parse data type attributes ((NOT) CASESPECIFIC/CS, UPPERCASE) on expressions</span><span class="pr-d">Jul 2026</span></li>
+<li><a class="pr-n" href="https://github.com/sqlfluff/sqlfluff/pull/8163" target="_blank" rel="noopener">#8163</a><span class="pr-t">Snowflake: parse scripting bind variables (:var) in expressions</span><span class="pr-d">Jul 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/roboflow.png" alt="roboflow" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/roboflow/rf-detr" target="_blank" rel="noopener">roboflow/rf-detr</a> <span class="muted">· 9 merged</span></div>
+<div class="card-date">Real-time detection and segmentation, SOTA on COCO · ★ 10.3k · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1810" target="_blank" rel="noopener">#1810</a><span class="pr-t">fix(datasets): keep Albumentations keypoints aligned with the image</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1525" target="_blank" rel="noopener">#1525</a><span class="pr-t">feat(predict): allow opt-in antialiased resizing</span><span class="pr-d">Oct 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1370" target="_blank" rel="noopener">#1370</a><span class="pr-t">feat(augment): support `ShiftScaleRotate` on the Kornia backend</span><span class="pr-d">Sep 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1350" target="_blank" rel="noopener">#1350</a><span class="pr-t">Read a scalar CLAHE `clip_limit` as a range, matching albumentations</span><span class="pr-d">Sep 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1395" target="_blank" rel="noopener">#1395</a><span class="pr-t">fix(augment): align Kornia GaussianBlur/GaussNoise defaults with albumentations</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1330" target="_blank" rel="noopener">#1330</a><span class="pr-t">feat(augment): support Perspective on the Kornia backend</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1277" target="_blank" rel="noopener">#1277</a><span class="pr-t">feat(augment): support Blur, Sharpen, Equalize and CLAHE on the Kornia backend</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1255" target="_blank" rel="noopener">#1255</a><span class="pr-t">fix(augment): accept a scalar or a pair for Kornia range params</span><span class="pr-d">Jul 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/rf-detr/pull/1249" target="_blank" rel="noopener">#1249</a><span class="pr-t">feat(augment): support ToGray on the Kornia backend</span><span class="pr-d">Jul 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/nvidia.png" alt="NVIDIA" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/NVIDIA/earth2studio" target="_blank" rel="noopener">NVIDIA/earth2studio</a> <span class="muted">· 7 merged</span></div>
+<div class="card-date">Deep learning framework for AI weather and climate · ★ 1.3k · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/NVIDIA/earth2studio/pull/1507" target="_blank" rel="noopener">#1507</a><span class="pr-t">keep leading zeros in ISD station ids</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/NVIDIA/earth2studio/pull/1492" target="_blank" rel="noopener">#1492</a><span class="pr-t">draw independent CorrelatedSphericalGaussian noise for each member</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/NVIDIA/earth2studio/pull/1495" target="_blank" rel="noopener">#1495</a><span class="pr-t">use all cloud layers for ISD total cloud cover</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/NVIDIA/earth2studio/pull/1493" target="_blank" rel="noopener">#1493</a><span class="pr-t">return NaN for missing points in GRIB data sources</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/NVIDIA/earth2studio/pull/1494" target="_blank" rel="noopener">#1494</a><span class="pr-t">only return IBTrACS rows near the requested times</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/NVIDIA/earth2studio/pull/1491" target="_blank" rel="noopener">#1491</a><span class="pr-t">fix energy score precision for more than 25 ensemble members</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/NVIDIA/earth2studio/pull/1490" target="_blank" rel="noopener">#1490</a><span class="pr-t">round IBTrACS times to the second</span><span class="pr-d">Dec 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/roboflow.png" alt="roboflow" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/roboflow/supervision" target="_blank" rel="noopener">roboflow/supervision</a> <span class="muted">· 4 merged</span></div>
+<div class="card-date">Reusable computer vision tools · ★ 52k · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/roboflow/supervision/pull/2499" target="_blank" rel="noopener">#2499</a><span class="pr-t">test(detection): add the geometry contract test</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/supervision/pull/2489" target="_blank" rel="noopener">#2489</a><span class="pr-t">fix(smoother): smooth oriented box corners alongside xyxy</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/supervision/pull/2321" target="_blank" rel="noopener">#2321</a><span class="pr-t">fix(coco): preserve segmentation in as_coco() round-trip</span><span class="pr-d">Jun 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/supervision/pull/2302" target="_blank" rel="noopener">#2302</a><span class="pr-t">chore: update YOLO OBB annotation export support</span><span class="pr-d">Jun 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/roboflow.png" alt="roboflow" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/roboflow/inference" target="_blank" rel="noopener">roboflow/inference</a> <span class="muted">· 3 merged</span></div>
+<div class="card-date">Computer vision inference server · ★ 2.5k · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/roboflow/inference/pull/2830" target="_blank" rel="noopener">#2830</a><span class="pr-t">fix(docs): keep brackets out of generated block page slugs</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/inference/pull/2805" target="_blank" rel="noopener">#2805</a><span class="pr-t">Apply the secure-gateway hosted gate to per-run step_execution_mode</span><span class="pr-d">Aug 2026</span></li>
+<li><a class="pr-n" href="https://github.com/roboflow/inference/pull/2795" target="_blank" rel="noopener">#2795</a><span class="pr-t">Make MemoryCache.acquire_lock actually serialise on one key</span><span class="pr-d">Aug 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/microsoft.png" alt="microsoft" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/microsoft/kiota-typescript" target="_blank" rel="noopener">microsoft/kiota-typescript</a> <span class="muted">· 3 merged</span></div>
+<div class="card-date">TypeScript libraries for Kiota API clients · ★ 62 · TypeScript</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-typescript/pull/2268" target="_blank" rel="noopener">#2268</a><span class="pr-t">fix(http): join multiple header values with a comma</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-typescript/pull/2267" target="_blank" rel="noopener">#2267</a><span class="pr-t">fix(form): don&#x27;t throw for unset nested objects and collections</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-typescript/pull/2269" target="_blank" rel="noopener">#2269</a><span class="pr-t">fix(http): return DateOnly, TimeOnly and Duration from sendPrimitive</span><span class="pr-d">Dec 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/copperheadhq.png" alt="copperheadhq" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/copperheadhq/copperhead" target="_blank" rel="noopener">copperheadhq/copperhead</a> <span class="muted">· 2 merged</span></div>
+<div class="card-date">AI agent for PCB design · ★ 763 · TypeScript</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/copperheadhq/copperhead/pull/438" target="_blank" rel="noopener">#438</a><span class="pr-t">fix(init): write config.json paths with forward slashes</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/copperheadhq/copperhead/pull/124" target="_blank" rel="noopener">#124</a><span class="pr-t">fix(docs): read markdown tables that omit the outer pipes</span><span class="pr-d">Jul 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/microsoft.png" alt="microsoft" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/microsoft/kiota-python" target="_blank" rel="noopener">microsoft/kiota-python</a> <span class="muted">· 2 merged</span></div>
+<div class="card-date">Abstractions for Kiota Python clients · ★ 31 · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-python/pull/951" target="_blank" rel="noopener">#951</a><span class="pr-t">fix(http): strip the trailing slash from the base url</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-python/pull/950" target="_blank" rel="noopener">#950</a><span class="pr-t">fix(http): set the base url in convert_to_native_async</span><span class="pr-d">Dec 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/microsoft.png" alt="microsoft" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/microsoft/kiota-abstractions-go" target="_blank" rel="noopener">microsoft/kiota-abstractions-go</a> <span class="muted">· 2 merged</span></div>
+<div class="card-date">Abstractions for Kiota Go SDKs · ★ 19 · Go</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-abstractions-go/pull/337" target="_blank" rel="noopener">#337</a><span class="pr-t">fix: remove the extra newline after multipart string values</span><span class="pr-d">Dec 2026</span></li>
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-abstractions-go/pull/338" target="_blank" rel="noopener">#338</a><span class="pr-t">fix: keep the path parameters of a reused request builder</span><span class="pr-d">Dec 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/microsoft.png" alt="microsoft" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/microsoft/debugpy" target="_blank" rel="noopener">microsoft/debugpy</a> <span class="muted">· 1 merged</span></div>
+<div class="card-date">Debug Adapter Protocol for Python · ★ 2.5k · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/microsoft/debugpy/pull/2118" target="_blank" rel="noopener">#2118</a><span class="pr-t">decode source request files with their source encoding</span><span class="pr-d">Dec 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/clipy-recorder.png" alt="clipy-recorder" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a> <span class="muted">· 1 merged</span></div>
+<div class="card-date">AI-native open-source screen recorder · ★ 2.3k · Rust</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/clipy-recorder/clipy/pull/399" target="_blank" rel="noopener">#399</a><span class="pr-t">fix(transcribe): name the cause when a chosen audio track&#x27;s input cannot be read</span><span class="pr-d">Nov 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/snowflakedb.png" alt="snowflakedb" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/snowflakedb/snowflake-connector-python" target="_blank" rel="noopener">snowflakedb/snowflake-connector-python</a> <span class="muted">· 1 merged</span></div>
+<div class="card-date">Snowflake&#x27;s official Python connector · ★ 732 · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/snowflakedb/snowflake-connector-python/pull/2907" target="_blank" rel="noopener">#2907</a><span class="pr-t">fix async AuthByKeyPair missing private_key_passphrase parameter</span><span class="pr-d">Jun 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/utksh1.png" alt="utksh1" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/utksh1/SecuScan" target="_blank" rel="noopener">utksh1/SecuScan</a> <span class="muted">· 1 merged</span></div>
+<div class="card-date">Local-first security scanning workspace · ★ 33 · Python</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/utksh1/SecuScan/pull/590" target="_blank" rel="noopener">#590</a><span class="pr-t">docs: sync repository map with actual repository structure</span><span class="pr-d">Jun 2026</span></li>
+</ul>
+</div>
+<div class="card fade">
+<div class="card-header">
+<div class="card-icon"><img src="img/logos/microsoft.png" alt="microsoft" loading="lazy" width="36" height="36"></div>
+<div class="card-meta">
+<div class="card-title"><a href="https://github.com/microsoft/kiota-http-go" target="_blank" rel="noopener">microsoft/kiota-http-go</a> <span class="muted">· 1 merged</span></div>
+<div class="card-date">Kiota HTTP provider for Go · ★ 21 · Go</div>
+</div>
+</div>
+<ul class="prs">
+<li><a class="pr-n" href="https://github.com/microsoft/kiota-http-go/pull/327" target="_blank" rel="noopener">#327</a><span class="pr-t">fix: support the date, time and uuid type names generated for SendPrimitive</span><span class="pr-d">Dec 2026</span></li>
+</ul>
+</div>
+</div>
+
+<div id="view-wins" class="view">
+<div class="posts-header">
+<h2 class="section-title">wins</h2>
+<p class="prose">Hackathons, pitch competitions and project expos. Most of these were with BillianceAI.</p>
+</div>
+<div class="stats fade">
+<div class="stat"><b>20</b><span>wins and awards</span></div>
+<div class="stat"><b>8</b><span>first places</span></div>
+<div class="stat"><b>₹1.1L</b><span>prize money, my teams</span></div>
+<div class="stat"><b>700+</b><span>teams beaten at Innovators' Day</span></div>
+</div>
+<div class="post-item fade" id="win-gpu">
+<div class="post-icon"><img src="img/wins/gpu-2.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">GPU Poster Fest 2.0</span>
+<div class="post-date">1st place · SRMIST, Kattankulathur</div>
+<div class="post-note">GPU-Core Tune, a microarchitectural framework that goes after warp scheduling leaving 20–40% of NVIDIA GPU cores idle.</div>
+</div>
+<div class="post-side">Nov 2025</div>
+</div>
+<div class="post-item fade" id="win-xploreai">
+<div class="post-icon"><img src="img/wins/xploreai-3.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">XPLORE.AI</span>
+<div class="post-date">1st place · KCG College of Technology, Chennai</div>
+<div class="post-note">First-place trophy, completing three wins in under a week.</div>
+</div>
+<div class="post-side"><b>₹10,000</b>Sep 2025</div>
+</div>
+<div class="post-item fade" id="win-sparktank">
+<div class="post-icon"><img src="img/wins/sparktank-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">SparkTank 3.0</span>
+<div class="post-date">3rd place · Vishnu Institute of Technology, Andhra Pradesh</div>
+<div class="post-note">National-level hackathon with BillianceAI, after a 1,200 km trip.</div>
+</div>
+<div class="post-side"><b>₹20,000</b>Sep 2025</div>
+</div>
+<div class="post-item fade" id="win-innovatorsday">
+<div class="post-icon"><img src="img/wins/innovatorsday-1.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Innovators&#x27; Day 2025</span>
+<div class="post-date">1st place · SMVEC, Puducherry</div>
+<div class="post-note">First out of 700+ teams from 50+ colleges across India, with BillianceAI.</div>
+</div>
+<div class="post-side"><b>₹15,000</b>Sep 2025</div>
+</div>
+<div class="post-item fade" id="win-kyberastra">
+<div class="post-icon"><img src="img/wins/kyberastra-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Kyberastra&#x27;25</span>
+<div class="post-date">4th place · Amrita Vishwa Vidyapeetham, Chennai</div>
+<div class="post-note">24-hour national hackathon: real-time ML threat detection and response.</div>
+</div>
+<div class="post-side">Sep 2025</div>
+</div>
+<div class="post-item fade" id="win-velammal">
+<div class="post-icon"><img src="img/wins/velammal-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Innovate 2K25</span>
+<div class="post-date">1st place · Velammal Institute of Technology, Ponneri</div>
+<div class="post-note">Placed first out of 423 at a two-day national project competition.</div>
+</div>
+<div class="post-side"><b>₹5,000</b>Aug 2025</div>
+</div>
+<div class="post-item fade" id="win-nexathon">
+<div class="post-icon"><img src="img/wins/nexathon-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Nexathon&#x27;25</span>
+<div class="post-date">Best Business Pitch · KCG College of Technology, Chennai</div>
+<div class="post-note">Cleared a screen of 380+ teams to reach the 24-hour on-site round.</div>
+</div>
+<div class="post-side">Apr 2025</div>
+</div>
+<div class="post-item fade" id="win-projectexpo">
+<div class="post-icon"><img src="img/wins/projectexpo-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Project Expo &#x27;25</span>
+<div class="post-date">3rd place · SRMIST, Kattankulathur</div>
+<div class="post-note">BillianceAI, judged by a jury led by the CEO of VPS Codebuilders.</div>
+</div>
+<div class="post-side"><b>₹5,000</b>Apr 2025</div>
+</div>
+<div class="post-item fade" id="win-technova">
+<div class="post-icon"><img src="img/wins/technova-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Technova · Qubitron 2k25</span>
+<div class="post-date">1st place · Coimbatore Institute of Technology</div>
+<div class="post-note">12-hour hackathon with an NVIDIA principal architect on the jury.</div>
+</div>
+<div class="post-side"><b>₹12,000</b>Mar 2025</div>
+</div>
+<div class="post-item fade" id="win-innovathon">
+<div class="post-icon"><img src="img/wins/innovathon-2.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Innovathon</span>
+<div class="post-date">1st place, startup pitch · St. Joseph&#x27;s College of Engineering, Chennai</div>
+<div class="post-note">BillianceAI, pitched by the business team.</div>
+</div>
+<div class="post-side">Mar 2025</div>
+</div>
+<div class="post-item fade" id="win-ideathon5">
+<div class="post-icon"><img src="img/wins/ideathon5-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Ideathon 5.0</span>
+<div class="post-date">3rd place · Team SRM Hackathon, SRMIST</div>
+<div class="post-note">Presented BillianceAI to the panel.</div>
+</div>
+<div class="post-side">Mar 2025</div>
+</div>
+<div class="post-item fade" id="win-ideaspark">
+<div class="post-icon"><img src="img/wins/ideaspark-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">IdeaSpark &#x27;25</span>
+<div class="post-date">1st place · Founders Club, SRMIST</div>
+<div class="post-note">First place and a cash prize for BillianceAI.</div>
+</div>
+<div class="post-side"><b>₹7,000</b>Mar 2025</div>
+</div>
+<div class="post-item fade" id="win-datathon">
+<div class="post-icon"><img src="img/wins/datathon-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">National Level Datathon</span>
+<div class="post-date">Best Innovation Award · SRM College of Management</div>
+<div class="post-note">Retail demand forecasting and market analysis built in under five hours.</div>
+</div>
+<div class="post-side">Mar 2025</div>
+</div>
+<div class="post-item fade" id="win-yesummit">
+<div class="post-icon"><img src="img/wins/yesummit-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Youth Entrepreneurs Summit 2025</span>
+<div class="post-date">Category winner · Christ University, Bangalore</div>
+<div class="post-note">BillianceAI won Technology and Innovation at the national round, pitched by the business team (₹25,000 not counted in my total).</div>
+</div>
+<div class="post-side">Feb 2025</div>
+</div>
+<div class="post-item fade" id="win-hackndroid">
+<div class="post-icon"><img src="img/wins/hackndroid-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">HackNDroid</span>
+<div class="post-date">3rd place · VIT Chennai</div>
+<div class="post-note">Third of 122 teams over 24 hours.</div>
+</div>
+<div class="post-side"><b>₹25,000</b>Feb 2025</div>
+</div>
+<div class="post-item fade" id="win-hackforge">
+<div class="post-icon"><img src="img/wins/hackforge-1.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Hackforge &#x27;25</span>
+<div class="post-date">2nd place · SRM Vadapalani, Chennai</div>
+<div class="post-note">Second of 60 teams.</div>
+</div>
+<div class="post-side"><b>₹8,000</b>Feb 2025</div>
+</div>
+<div class="post-item fade" id="win-phoenix">
+<div class="post-icon"><img src="img/wins/phoenix-1.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Phoenix &#x27;25 · Intbot</span>
+<div class="post-date">1st place · SRMIST Ramapuram, Chennai</div>
+<div class="post-note">First place presenting Billiance.</div>
+</div>
+<div class="post-side">Feb 2025</div>
+</div>
+<div class="post-item fade" id="win-ethoz">
+<div class="post-icon"><img src="img/wins/ethoz-0.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Ethoz</span>
+<div class="post-date">2nd place · Startup pitch, Chennai</div>
+<div class="post-note">Second place pitching BillianceAI.</div>
+</div>
+<div class="post-side">Feb 2025</div>
+</div>
+<div class="post-item fade" id="win-ultron">
+<div class="post-icon"><img src="img/wins/ultron-2.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Ultron 8.0</span>
+<div class="post-date">Top 15 · SRMIST, Kattankulathur</div>
+<div class="post-note">Top 15 teams out of 2,700+ applicants in a 24-hour hackathon.</div>
+</div>
+<div class="post-side">Jan 2025</div>
+</div>
+<div class="post-item fade" id="win-creatorsclash">
+<div class="post-icon"><img src="img/wins/creatorsclash-2.jpg" alt="" loading="lazy" width="36" height="36"></div>
+<div class="post-body">
+<span class="post-title plain">Creators Clash</span>
+<div class="post-date">1st place · St. Joseph&#x27;s College of Engineering, Chennai</div>
+<div class="post-note">30-minute on-the-spot rounds: an ideathon, then UI/UX design.</div>
+</div>
+<div class="post-side"><b>₹3,000</b>Sep 2024</div>
+</div>
+<p class="footnote">Prize amounts come from the cheques and certificates in my LinkedIn posts. The ₹1,10,000 total only counts teams I was on.</p>
+</div>
+</main>
+
+<div class="footer-space"></div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
