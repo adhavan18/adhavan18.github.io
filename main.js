@@ -18,6 +18,7 @@ function showView(view, scroll) {
   });
   if (scroll) window.scrollTo({ top: 0, behavior: 'smooth' });
   countUp();
+  document.querySelectorAll('.view.active .graph-scroll').forEach(g => { g.scrollLeft = g.scrollWidth; });
 }
 
 /* ── Stat numbers count up once per view ────────────────── */
